@@ -1,6 +1,6 @@
 # Navigation
-[home](home)
+ - [home](home)
 # Petal Setup
-[Petal Firmware](Petal Firmware]
-[Powering the Petal](Powering the Petal)
-# Using FloraNet
+ - [Petal Firmware](Petal Firmware]
+ - [Powering the Petal](Powering the Petal)
+
