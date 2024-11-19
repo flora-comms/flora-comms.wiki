@@ -30,5 +30,12 @@ Open the (LINK TO chat-ui) folder in vsCode, inside you will find a file titled 
 
 Write the contents of (LINK TO chat-ui) to a micro-sd card and insert into the card reader on the device. This _Petal Radio is now ready to be deployed into a _Floranet_!!
 
+## Powering the Petal
+
+### Power option 
+USB, 2 lithium cells, etc.
+### Solar power
+Sizing batteries and panel for an installation at Camosun college 
+
 
 
