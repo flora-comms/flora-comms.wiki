@@ -16,7 +16,15 @@ Plug the _Petal Radio_ into your computer using the micro-usb port on the device
 
 ![Screenshot 2024-11-19 at 12 55 50 PM](https://github.com/user-attachments/assets/89aed82f-2219-413a-801f-b91a72cd88cd)
 
-Click the build button in platformIO (SCREENSHOT)and the firmware will compile and write to the device. Once completed (SCREENSHOT) press reset, the onboard LED should blink three times on a reset indicating the firmware has been successfully flashed to the _Petal Radio_.
+Click the upload button in platformIO and the firmware will compile and write to the device. 
+
+![Screenshot 2024-11-19 at 12 59 13 PM](https://github.com/user-attachments/assets/93b5edc1-b456-4999-b150-6d57d98de329)
+
+Once completed press reset, the onboard LED should blink three times on a reset indicating the firmware has been successfully flashed to the _Petal Radio_.
+
+![Screenshot 2024-11-19 at 1 04 40 PM](https://github.com/user-attachments/assets/e156a16a-4676-40cc-a7a2-c8be54e6bb1b)
+
+
 
 ### SD-Card 
  
