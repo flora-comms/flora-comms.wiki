@@ -2,7 +2,9 @@
 
 ### Build environment
 
-We've developed _Floranet_ using the platformio extension in Visual Studio code (vsCode). If you don't have vsCode downloaded on your computer begin by downloading it and installing the platformio extension(LINKS & SCREENSHOTS). Next clone (LINK TO FIRMWARE FOLDER) and open in vsCode, with platformIO downloaded it will recognize the platform.ini file and the build environment will be created for you.
+We've developed _FloraNet_ using the platformio extension in Visual Studio code (VSCode). If you don't have VSCode on your computer begin by [downloading and installing it](https://code.visualstudio.com/download) and [installing](https://platformio.org/install/ide?install=vscode) the platformio extension from the VSCODE extension manager.
+
+Next clone (LINK TO FIRMWARE FOLDER) and open in vsCode, with platformIO downloaded it will recognize the platform.ini file and the build environment will be created for you.
 
 ### Config file 
 
@@ -10,7 +12,11 @@ Is there any configuration? our hardware only works at 915
 
 ### Uploading firmware to Petal
 
-Plug the _Petal Radio_ into your computer using the micro-usb port on the device. To ensure the _Petal Radio_ is in boot mode hold the boot button, then press the reset button, and then release the boot button. In platformIO you should now see a new USB device appear in the ports at the bottom of the screen (SCREENSHOT). Click the build button in platformIO (SCREENSHOT)and the firmware will compile and write to the device. Once completed (SCREENSHOT) press reset, the onboard LED should blink three times on a reset indicating the firmware has been successfully flashed to the _Petal Radio_.
+Plug the _Petal Radio_ into your computer using the micro-usb port on the device. To ensure the _Petal Radio_ is in boot mode hold the boot button, then press the reset button, and then release the boot button. In platformIO you should now see a new USB device appear in the ports at the bottom of the screen.
+
+![Screenshot 2024-11-19 at 12 55 50 PM](https://github.com/user-attachments/assets/89aed82f-2219-413a-801f-b91a72cd88cd)
+
+Click the build button in platformIO (SCREENSHOT)and the firmware will compile and write to the device. Once completed (SCREENSHOT) press reset, the onboard LED should blink three times on a reset indicating the firmware has been successfully flashed to the _Petal Radio_.
 
 ### SD-Card 
  
