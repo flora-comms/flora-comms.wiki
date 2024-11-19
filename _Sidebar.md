@@ -1,8 +1,8 @@
-# Navigation
+## Navigation
  - [home](home)
-# Petal Setup
+### Petal Setup
  - [Petal Firmware](petal-firmware)
  - [Powering the Petal](powering-the-petal)
-# Using FloraNet
+## Using FloraNet
 - [Launching Web-App](launching-webapp)
 
