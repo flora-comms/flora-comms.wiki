@@ -1,6 +1,6 @@
-### Nodes
-#### Placement 
-#### Enclosures
-### Connecting to a node
-### User interface
-### Troubleshooting 
+## Nodes
+### Placement 
+### Enclosures
+## Connecting to a node
+## User interface
+## Troubleshooting 
