@@ -2,9 +2,11 @@
 
 ### Build environment
 
+Begin by Cloning (LINK TO FLORA SOFTWARE) to your computer, this repository contains the _Petal Radio's_ firmware and all the necessary files to deploy the _FloraNet_ web application. All of the files and folders referenced in this guide are located in this repository.
+
 We've developed _FloraNet_ using the platformio extension in Visual Studio code (VSCode). If you don't have VSCode on your computer begin by [downloading and installing it](https://code.visualstudio.com/download) and [installing](https://platformio.org/install/ide?install=vscode) the platformio extension from the VSCODE extension manager.
 
-Next clone (LINK TO FIRMWARE FOLDER) and open in vsCode, with platformIO downloaded it will recognize the platform.ini file and the build environment will be created for you.
+Next open the (LINK TO FIRMWARE FOLDER) in VSCode, with platformIO installed it will recognize the platform.ini file and the build environment will be created for you.
 
 ### Config file 
 
