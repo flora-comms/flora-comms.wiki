@@ -32,7 +32,7 @@ Write the contents of (LINK TO chat-ui) to a micro-sd card and insert into the c
 
 ## Powering the Petal
 
-### Power option 
+### Power options 
 USB, 2 lithium cells, etc.
 ### Solar power
 Sizing batteries and panel for an installation at Camosun college 
