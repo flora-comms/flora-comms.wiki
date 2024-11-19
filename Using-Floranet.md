@@ -1,5 +1,6 @@
-### Node Placement 
-Range testing from kludahk trail this summer
+### Nodes
+#### Placement 
+#### Enclosures
 ### Connecting to a node
 ### User interface
 ### Troubleshooting 
