@@ -30,7 +30,9 @@ Once completed press reset, the onboard LED should blink three times on a reset 
 
 ### SD-Card 
  
-Open the (LINK TO chat-ui) folder in vsCode, inside you will find a file titled (LINK to LOOKUP.JSON), This is where you will define the nodes in your network. The 0th index of this JSON object is reserved to define the title of the node that you are uploading to, the remaining lines are used to give names to the nodes in your network. An example is shown below with a five node network that identifies this specific node as the "Tower" node. each node you plan to have in your _Floranet_ will need a line in this file. 
+Open the (LINK TO chat-ui) folder in VSCode, inside you will find a file titled (LINK to LOOKUP.JSON), This is where you will define the nodes in your  _FloraNet_ network. The 0th index of this JSON object is reserved to define the title of the node that you are uploading to, the remaining lines are used to give names to the nodes in your network. 
+
+An example is shown below with a five node network that identifies this specific node as the "Tower" node. each node you plan to have in your _Floranet_ will need a line in this file. 
 
 `
 {
