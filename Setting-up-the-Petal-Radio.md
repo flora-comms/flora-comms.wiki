@@ -61,7 +61,7 @@ Though _Petals_ LVD works with the three provided battery options, leaving the j
 
 ## Solar power
 
-The _Petal Radio_ has been designed to be used in off-grid installations powered by battery banks and solar panels. Below are some resources and guidelines for appropriately sizing the battery bank capacity and choosing a solar panel for your petal installation. We recommend choosing one of the three battery configurations designed to work with the LVD and a solar panel that has an open circuit voltage greater than the battery bank voltage, and includes a built in charge controller. 
+The _Petal Radio_ has been designed to be used in off-grid installations powered by battery banks and solar panels. Below are some resources and guidelines for appropriately sizing the battery bank capacity and choosing a solar panel for your petal installation. We recommend choosing one of the three battery configurations designed to work with the LVD and a solar panel that has an open circuit voltage greater than the battery bank voltage, along with a charge controller suitable for your chosen batteries chemical composition. 
 
 Begin by visiting the web-page https://pvwatts.nrel.gov , we will use this as a resource to find the average daily sun-hours(KWh/m^2/day) for a given location. Enter in your location and click through to the results page using the default system settings. I've provided an example below for the Camosun College interurban campus in Victoria, BC, Canada. 
 
