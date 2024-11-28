@@ -13,4 +13,4 @@ To Launch the web-application visit _floranet.local_ in your browser or scan the
 
 ## User interface
 
-
+<img src="https://github.com/user-attachments/assets/081ea35d-8985-477d-86ea-7c632ea0a63d" width = "40%">
