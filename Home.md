@@ -2,7 +2,7 @@
 ![floranet-hierarchy](https://github.com/user-attachments/assets/95fc262e-be3e-42b9-8de7-18b1926aaf2f)
 
 <h1>
-  <img src="https://github.com/user-attachments/assets/e184cea8-a148-42a0-8760-7777ea4b0dd9" alt="FloraNet Logo" width="70%">
+  <img src="https://github.com/user-attachments/assets/e184cea8-a148-42a0-8760-7777ea4b0dd9" alt="FloraNet Logo" width="7%">
   FloraNet
 </h1>
 
