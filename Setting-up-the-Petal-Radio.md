@@ -10,7 +10,7 @@ Next open the (LINK TO FIRMWARE FOLDER) in VSCode, with platformIO installed it 
 
 ## Config file 
 
-Within the Flora Firmware folder there is a file called [ConfigOptions.h](LINK TO FILE), within this file there are some settings you can configure for your specific _Petal Radio_ setup.
+Within the Flora Firmware folder there is a file called [ConfigOptions.h](LINK TO FILE), in this file there are some settings you can configure for your specific _Petal Radio_ setup.
 
 Currently the _FloraNet_ firmware will work on the _Petal Radio_ and the LILYGO T3 S3 development board. Uncomment the board you are planning to use.
 
@@ -20,7 +20,9 @@ Currently the _FloraNet_ firmware will work on the _Petal Radio_ and the LILYGO 
 //#define LILYGO_T3_S3_V1_2
 #define PETAL_V0_0
 ```
-There are also options to set the "LORA_MODE" of the device, changing this will adjust the bandwidth, spread factor and coding rate of the Semtech SX1262 transceiver. These adjustments ultimately represent a trade-off between transmission time and range a packet can be sent between nodes. This can be adjusted for your specific installation, installations with shorter distances between nodes can utilize faster modes, but if you are struggling to transmit messages over longer distance this can be adjusted to slower modes to increase range. 
+There are also options to set the "LORA_MODE" of the device, changing this will adjust the bandwidth, spread factor and coding rate of the Semtech SX1262 transceiver. These adjustments ultimately provide a trade-off between transmission time and the range a packet can be sent between nodes. This can be adjusted for your specific installation, with shorter distances between nodes faster modes can be utilized, but if you are struggling to transmit messages over longer distance this can be adjusted to slower modes to increase range. 
+
+Adjusting the "LORA_MODE" will also have an effect on the power consumption of the board, slower settings have the consequence of higher power draw from the transceiver.  
 
 NOTE: All nodes in a network must be configured with the same LORA_MODE.
 
