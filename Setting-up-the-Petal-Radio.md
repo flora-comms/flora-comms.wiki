@@ -10,17 +10,44 @@ Next open the (LINK TO FIRMWARE FOLDER) in VSCode, with platformIO installed it 
 
 ## Config file 
 
-Is there any configuration? our hardware only works at 915
+Within the Flora Firmware folder there is a file called [ConfigOptions.h](LINK TO FILE), within this file there are some settings you can configure for your specific _Petal Radio_ setup.
+
+Currently the _FloraNet_ firmware will work on the _Petal Radio_ and the LILYGO T3 S3 development board. Uncomment the board you are planning to use.
+
+``` cpp
+// ----- BOARD OPTIONS ------ //
+
+//#define LILYGO_T3_S3_V1_2
+#define PETAL_V0_0
+```
+``` cpp
+#define LORA_MODE_SHORT_TURBO // 21.88 kbps
+
+// #define LORA_MODE_SHORT_FAST     // 10.94 kbps
+
+// #define LORA_MODE_MED_FAST       // 3.52 kbps
+
+// #define LORA_MODE_MED_SLOW       // 1.95 kbps
+
+// #define LORA_MODE_LONG_FAST      // 1.07 kbps
+
+// #define LORA_MODE_LONG_MOD       // 0.34 kbps
+
+// #define LORA_MODE_LONG_SLOW      // 0.18 kbps
+
+// #define LORA_MODE_V_LONG_SLOW    // 0.09 kbps
+```
 
 ## Uploading firmware to Petal
 
 Plug the _Petal Radio_ into your computer using the micro-usb port on the device. To ensure the _Petal Radio_ is in boot mode hold the boot button, then press the reset button, and then release the boot button. In platformIO you should now see a new USB device appear in the ports at the bottom of the screen.
 
-![Screenshot 2024-11-19 at 12 55 50 PM](https://github.com/user-attachments/assets/89aed82f-2219-413a-801f-b91a72cd88cd)
+<img src="https://github.com/user-attachments/assets/89aed82f-2219-413a-801f-b91a72cd88cd" alt="usb" width="25%">
+
 
 Click the upload button in platformIO and the firmware will compile and write to the device. 
 
-![Screenshot 2024-11-19 at 12 59 13 PM](https://github.com/user-attachments/assets/93b5edc1-b456-4999-b150-6d57d98de329)
+<img src="https://github.com/user-attachments/assets/93b5edc1-b456-4999-b150-6d57d98de329" alt="upload" width="25%">
 
 Once completed press reset, the onboard LED should blink three times on a reset indicating the firmware has been successfully flashed to the _Petal Radio_.
 
@@ -32,7 +59,7 @@ Open the (LINK TO chat-ui) folder in VSCode, inside you will find a file titled 
 
 An example is shown below with a five node network that identifies this specific node as the "Tower" node. each node you plan to have in your _Floranet_ will need a line in this file. 
 
-`
+```cpp
 {
     "0":5,
     "1":"Tent",
@@ -42,7 +69,7 @@ An example is shown below with a five node network that identifies this specific
     "5":"Tower",
     "6":"Meadow"
 }
-`
+```
 
 Write the contents of (LINK TO chat-ui) to a micro-sd card and insert into the card reader on the device. This _Petal Radio is now ready to be deployed into a _Floranet_!!
 
