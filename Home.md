@@ -15,7 +15,7 @@ We've written custom [firmware](LINK TO FIRMWARE FOLDER) for the _Petal Radio's_
 
 Users can access _FlorNet_ and send messages to other nodes by using the [Web Application](LINK TO WEB-APP FOLDER) we have developed. To limit file size and ensure compatibility across different browsers we have written the application using vanilla javascript, HTML and CSS. 
 
-From flashing the firmware to the _Petal Radio_ to placement of nodes this wiki contains all the necessary information to guide you through setting up and deploying _Floranet_
+
 
 
 
