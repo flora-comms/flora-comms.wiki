@@ -1,14 +1,21 @@
 
 ![floranet-hierarchy](https://github.com/user-attachments/assets/95fc262e-be3e-42b9-8de7-18b1926aaf2f)
 
+# FloraNet
+FloraNet is an installed network of _Petal Radios_ . A user can connect to a node using its local wifi network and send messages via the web-application. Messages will then be sent throughout the network using LoRa digital modulation. 
 
-## Petal Radio
-DEFINE THE PETAL
+### Petal Radio
+The _Petal Radio_ is a digital radio that uses a ESP-32-S3 as a microprocessor and Semtech SX1262 based module as its radio transceiver. All schematics, board files, and other information on the _Petal Radio_ can be found in the [Hardware](LINK TO HARDWARE) folder.
 
-## FloraNet
-DEFINE FLORANET
+### FloraNet Firmware
 
-From flashing the firmware to the _Petal Radio_ to placement of nodes this wiki contains all the necessary information to guide you through setting up and deploying _Floranet_
+We've written custom [firmware](LINK TO FIRMWARE FOLDER) for the _Petal Radio's_, It handles tasks such as power management, the messaging protocol, and serving the web application. We are running [FreeRTOS](https://github.com/FreeRTOS) to manage these tasks and have used the [Espressif core library](https://github.com/espressif) to setup our hardware. To communicate with our radio transceiver we've made use of the [RadioLib Library](https://github.com/jgromes/RadioLib) and to serve the web-application and establish a web-socket with the client we've used the [ESPAsyncWebServer Library](https://github.com/me-no-dev/ESPAsyncWebServer).
+
+### Web-Application
+
+Users can access _FlorNet_ and send messages to other nodes by using the [Web Application](LINK TO WEB-APP FOLDER) we have developed. To limit file size and ensure compatibility across different browsers we have written the application using vanilla javascript, HTML and CSS. 
+
+## From flashing the firmware to the _Petal Radio_ to placement of nodes this wiki contains all the necessary information to guide you through setting up and deploying _Floranet_
 
 
 
