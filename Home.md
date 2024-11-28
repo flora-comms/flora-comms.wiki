@@ -1,4 +1,6 @@
 
+![floranet-hierarchy](https://github.com/user-attachments/assets/95fc262e-be3e-42b9-8de7-18b1926aaf2f)
+
 
 ## Petal Radio
 DEFINE THE PETAL
