@@ -1,6 +1,6 @@
-## Petal Firmware
+# Petal Firmware
 
-### Build environment
+## Build environment
 
 Begin by Cloning (LINK TO FLORA SOFTWARE) to your computer, this repository contains the _Petal Radio's_ firmware and all the necessary files to deploy the _FloraNet_ web application. All of the files and folders referenced in this guide are located in this repository.
 
@@ -8,11 +8,11 @@ We've developed _FloraNet_ using the platformio extension in Visual Studio code 
 
 Next open the (LINK TO FIRMWARE FOLDER) in VSCode, with platformIO installed it will recognize the platform.ini file and the build environment will be created for you.
 
-### Config file 
+## Config file 
 
 Is there any configuration? our hardware only works at 915
 
-### Uploading firmware to Petal
+## Uploading firmware to Petal
 
 Plug the _Petal Radio_ into your computer using the micro-usb port on the device. To ensure the _Petal Radio_ is in boot mode hold the boot button, then press the reset button, and then release the boot button. In platformIO you should now see a new USB device appear in the ports at the bottom of the screen.
 
@@ -26,9 +26,7 @@ Once completed press reset, the onboard LED should blink three times on a reset 
 
 ![Screenshot 2024-11-19 at 1 04 40 PM](https://github.com/user-attachments/assets/e156a16a-4676-40cc-a7a2-c8be54e6bb1b)
 
-
-
-### SD-Card 
+## SD-Card 
  
 Open the (LINK TO chat-ui) folder in VSCode, inside you will find a file titled (LINK to LOOKUP.JSON), This is where you will define the nodes in your  _FloraNet_ network. The 0th index of this JSON object is reserved to define the title of the node that you are uploading to, the remaining lines are used to give names to the nodes in your network. 
 
@@ -48,12 +46,28 @@ An example is shown below with a five node network that identifies this specific
 
 Write the contents of (LINK TO chat-ui) to a micro-sd card and insert into the card reader on the device. This _Petal Radio is now ready to be deployed into a _Floranet_!!
 
-## Powering the Petal
+# Powering the Petal
 
-### Power options 
-USB, 2 lithium cells, etc.
-### Solar power
-Sizing batteries and panel for an installation at Camosun college 
+## Power options 
+The _Petal Radio_ can be powered via the on-board micro-usb connector or the screw terminals on bottom left corner of the board.
+
+![power-options](https://github.com/user-attachments/assets/f23903cf-e690-4172-b07d-6a931f29c835)
+
+The _Petal_ has an incorporated Low Voltage Disconnect (LVD) to protect connected battery cells. This will disconnect the device when the batteries reach a low voltage and reconnect it when the batteries have charged sufficiently. The LVD is designed to work with 6V and 12V LiFePO4/Lithium and 12V lead-acid/AGM battery types. The LVD is configured by placing a jumper across the pin on the bottom row which correlates to tour chosen battery and the pin above it on the top row. Pin configuration is shown in the image below.
+
+![petal-jumpers](https://github.com/user-attachments/assets/054bd60f-67df-4473-92a5-c45101b2d213)
+
+Though _Petals_ LVD works with the three provided battery options, leaving the jumper off of the board will disconnect the LVD circuit and the board can be powered by any voltage from 3.8V to 30V.
+
+## Solar power
+The _Petal Radio_ has been designed to be used in off-grid installations powered by battery banks and solar panels. Below are some resources and guidelines for appropriately sizing the battery bank capacity and choosing a solar panel for your petal installation. 
+
+Begin by visiting the web-page https://pvwatts.nrel.gov , we will use this as a resource to find the average sun-hours(KWh/m^2/day) for a given location. Enter in your location and click through to the results using the default system settings. I've provided an example below for the Camosun College interurban campus in Victoria, BC, Canada. 
+
+![Screenshot 2024-11-27 at 7 01 22 PM](https://github.com/user-attachments/assets/bf0f8d19-bec8-4e99-bcb6-9245c8e20814)
+
+Make note of the value of which month has the lowest sun-hours, for our example it is January with a value of 1.51.
+
 
 
 
