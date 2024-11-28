@@ -11,7 +11,7 @@ The _Petal Radio_ is a digital radio that uses a ESP-32-S3 as a microprocessor a
 
 We've written custom [firmware](LINK TO FIRMWARE FOLDER) for the _Petal Radio's_, It handles tasks such as power management, the messaging protocol, and serving the web application. We are running [FreeRTOS](https://github.com/FreeRTOS) to manage these tasks and have used the [Espressif core library](https://github.com/espressif) to setup our hardware. To communicate with our radio transceiver we've made use of the [RadioLib Library](https://github.com/jgromes/RadioLib) and to serve the web-application and establish a web-socket with the client we've used the [ESPAsyncWebServer Library](https://github.com/me-no-dev/ESPAsyncWebServer).
 
-### Web-Application
+### FloraNet Web-Application
 
 Users can access _FlorNet_ and send messages to other nodes by using the [Web Application](LINK TO WEB-APP FOLDER) we have developed. To limit file size and ensure compatibility across different browsers we have written the application using vanilla javascript, HTML and CSS. 
 
