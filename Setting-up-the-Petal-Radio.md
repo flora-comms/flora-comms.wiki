@@ -20,6 +20,10 @@ Currently the _FloraNet_ firmware will work on the _Petal Radio_ and the LILYGO 
 //#define LILYGO_T3_S3_V1_2
 #define PETAL_V0_0
 ```
+There are also options to set the "LORA_MODE" of the device, changing this will adjust the bandwidth, spread factor and coding rate of the Semtech SX1262 transceiver. These adjustments ultimately represent a trade-off between transmission time and range a packet can be sent between nodes. This can be adjusted for your specific installation, installations with shorter distances between nodes can utilize faster modes, but if you are struggling to transmit messages over longer distance this can be adjusted to slower modes to increase range. 
+
+NOTE: All nodes in a network must be configured with the same LORA_MODE.
+
 ``` cpp
 #define LORA_MODE_SHORT_TURBO // 21.88 kbps
 
