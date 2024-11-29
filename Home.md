@@ -4,8 +4,8 @@
 ## Table of Contents
 - [Home](Home)
   - [Petal Radio](#petal-radio)
-- [Setting Up the petal Radio](setting-up-the-petal-radio)
-  - [Prerequisites](Setup-Guide#prerequisites)
+- [Setting Up the Petal Radio](setting-up-the-petal-radio)
+  - [Petal Firmware](setting-up-the-petal-radio#petal-firmware)
   - [Installation](Setup-Guide#installation)
 
 <h1>
