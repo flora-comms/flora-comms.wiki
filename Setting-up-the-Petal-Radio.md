@@ -2,7 +2,10 @@
 Get started by cloning [Flora Communications]() Repository to your computer. 
 - _this folder contains the _Petal Radio's_ firmware and all the necessary files to deploy the _FloraNet_ web application. All of the files and folders referenced in this  guide are located in this repository._
 
+<br>
+
 ## Creating the build environment
+
 We've developed _FloraNet_ using the PlatformIO extension in Visual Studio code (VSCode). Follow these steps to get setup to program the  _Petal Radio_.
 
 1. [Download and install](https://code.visualstudio.com/download) VSCode on your computer
@@ -10,8 +13,9 @@ We've developed _FloraNet_ using the PlatformIO extension in Visual Studio code 
 3. Open the [Firmware]() Folder in VSCode
    - _This Folder contains a  platform.ini file, PlatformIO will recognize this and setup the rest of the build environment for you_
 
-## Modify the Configuration file 
+<br>
 
+## Modify the Configuration file 
 All configurable settings have been broken out into a file called [ConfigOptions.h](), this file can be located within the [Firmware]() folder. Leave this file alone if you would like to flash your board witht he default _FloraNet_ configuration. 
 
 1. Uncomment the line containing the hardware you are uploading to  
@@ -50,25 +54,24 @@ All configurable settings have been broken out into a file called [ConfigOptions
 // #define LORA_MODE_V_LONG_SLOW    // 0.09 kbps
 ```
 
-## Uploading firmware to Petal
+<br>
 
+## Uploading firmware to Petal
 Follow these steps to flash your device with the _FloraNet_ Firmware.
 
 1. Plug the _Petal Radio_ into your computer using the micro-usb port on the device.
 2. Put _Petal Radio_ into boot mode 
      - _Hold the boot button, then press the reset button, and then release the boot button. In PlatformIO you should now see a new USB device appear in the ports at the bottom of the screen._
 
-        <img src="https://github.com/user-attachments/assets/89aed82f-2219-413a-801f-b91a72cd88cd" alt="usb" width="35%">
+        <img src="https://github.com/user-attachments/assets/89aed82f-2219-413a-801f-b91a72cd88cd" alt="usb" width="30%">
 
 
 3. Upload firmware to the _Petal Radio_
    - _Click the upload button in platformIO and the firmware will compile and write to the device._
 
-        <img src="https://github.com/user-attachments/assets/93b5edc1-b456-4999-b150-6d57d98de329" alt="upload" width="40%">
+        <img src="https://github.com/user-attachments/assets/93b5edc1-b456-4999-b150-6d57d98de329" alt="upload" width="35%">
 4. Confirm _Petal_ was programmed successfully 
    - _After the program is finshed compiling and writing to the board you should see the same SUCCESS indicator in the output of VSCode. To confirm the firmware has been written successfully press RESET on the board and the LED should blink green three times_
-
-
 
 <img src="https://github.com/user-attachments/assets/e156a16a-4676-40cc-a7a2-c8be54e6bb1b" width ="100%">
 
