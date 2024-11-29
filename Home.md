@@ -1,17 +1,17 @@
 
 ![floranet-hierarchy](https://github.com/user-attachments/assets/95fc262e-be3e-42b9-8de7-18b1926aaf2f)
 
+## Table of Contents
+- [Home](Home)
+  - [Petal Radio](#petal-radio)
+- [Setting Up the petal Radio](setting-up-the-petal-radio)
+  - [Prerequisites](Setup-Guide#prerequisites)
+  - [Installation](Setup-Guide#installation)
+
 <h1>
   <img src="https://github.com/user-attachments/assets/e184cea8-a148-42a0-8760-7777ea4b0dd9" alt="FloraNet Logo" width="5%">
   FloraNet
 </h1>
-
-## Table of Contents
-- [Home](Home)
-- [Setup Guide](Setup-Guide)
-  - [Prerequisites](Setup-Guide#prerequisites)
-  - [Installation](Setup-Guide#installation)
-
 FloraNet is an installed network of _Petal Radios_ . A user can connect to a node using its local wifi network and send messages via the web-application. Messages will then be sent throughout the network using LoRa digital modulation. 
 
 ### Petal Radio
