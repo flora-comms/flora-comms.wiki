@@ -1,18 +1,21 @@
 # Petal Firmware
+Get started by cloning [Flora Communications]() Repository to your computer. 
+- _this folder contains the _Petal Radio's_ firmware and all the necessary files to deploy the _FloraNet_ web application. All of the files and folders referenced in this  guide are located in this repository._
 
-## Build environment
+## Creating the build environment
+We've developed _FloraNet_ using the PlatformIO extension in Visual Studio code (VSCode). Follow these steps to get setup to program the  _Petal Radio_.
 
-Begin by Cloning (LINK TO FLORA SOFTWARE) to your computer, this repository contains the _Petal Radio's_ firmware and all the necessary files to deploy the _FloraNet_ web application. All of the files and folders referenced in this guide are located in this repository.
+1. [Download and install](https://code.visualstudio.com/download) VSCode on your computer
+2. [Install](https://platformio.org/install/ide?install=vscode) PlatformIO from the VSCode Extension Manager
+3. Open the [Firmware]() Folder in VSCode
+   - _This Folder contains a  platform.ini file, PlatformIO will recognize this and setup the rest of the build environment for you_
 
-We've developed _FloraNet_ using the platformio extension in Visual Studio code (VSCode). If you don't have VSCode on your computer begin by [downloading and installing it](https://code.visualstudio.com/download) and [installing](https://platformio.org/install/ide?install=vscode) the platformio extension from the VSCODE extension manager.
+## Modify the Configuration file 
 
-Next open the (LINK TO FIRMWARE FOLDER) in VSCode, with platformIO installed it will recognize the platform.ini file and the build environment will be created for you.
+All configurable settings have been broken out into a file called [ConfigOptions.h](), this file can be located within the [Firmware]() folder. Leave this file alone if you would like to flash your board witht he default _FloraNet_ configuration. 
 
-## Config file 
-
-Within the Flora Firmware folder there is a file called [ConfigOptions.h](LINK TO FILE), in this file there are some settings you can configure for your specific _Petal Radio_ setup.
-
-Currently the _FloraNet_ firmware will work on the _Petal Radio_ and the LILYGO T3 S3 development board. Uncomment the board you are planning to use.
+1. Uncomment the line containing the hardware you are uploading to  
+   - _Currently the _FloraNet_ firmware will work on the _Petal Radio_ and the LILYGO T3 S3 development board._ 
 
 ``` cpp
 // ----- BOARD OPTIONS ------ //
@@ -20,11 +23,14 @@ Currently the _FloraNet_ firmware will work on the _Petal Radio_ and the LILYGO 
 //#define LILYGO_T3_S3_V1_2
 #define PETAL_V0_0
 ```
-There are also options to set the "LORA_MODE" of the device, changing this will adjust the bandwidth, spread factor and coding rate of the Semtech SX1262 transceiver. These adjustments ultimately provide a trade-off between transmission time and the range a packet can be sent between nodes. This can be adjusted for your specific installation, with shorter distances between nodes faster modes can be utilized, but if you are struggling to transmit messages over longer distance this can be adjusted to slower modes to increase range. 
 
-Adjusting the "LORA_MODE" will also have an effect on the power consumption of the board, slower settings have the consequence of higher power draw from the transceiver.  
+1. Uncomment the line to set the "LORA_MODE" of the transceiver 
+     - _Changing the operating mode of the transceiver will change the data-rate (Kilobits per second) at which packets are transmitted and received by the digtial radio. These adjustments ultimately provide a trade-off between transmission time and the range a packet can be sent between nodes._ 
+2. Optimize settings for your installation
+     - _The transceiver mode may need to be adjusted for your specific installation, this may be a trial and error process but as a rule-of-thumb aim for the fastest mode at which you can still reliably send and receive messages_.
+ 
 
-NOTE: All nodes in a network must be configured with the same LORA_MODE.
+:warning: **NOTE**: All nodes in a network must be configured with the same LORA_MODE.
 
 ``` cpp
 #define LORA_MODE_SHORT_TURBO // 21.88 kbps
@@ -46,18 +52,25 @@ NOTE: All nodes in a network must be configured with the same LORA_MODE.
 
 ## Uploading firmware to Petal
 
-Plug the _Petal Radio_ into your computer using the micro-usb port on the device. To ensure the _Petal Radio_ is in boot mode hold the boot button, then press the reset button, and then release the boot button. In platformIO you should now see a new USB device appear in the ports at the bottom of the screen.
+Follow these steps to flash your device with the _FloraNet_ Firmware.
 
-<img src="https://github.com/user-attachments/assets/89aed82f-2219-413a-801f-b91a72cd88cd" alt="usb" width="25%">
+1. Plug the _Petal Radio_ into your computer using the micro-usb port on the device.
+2. Put _Petal Radio_ into boot mode 
+     - _Hold the boot button, then press the reset button, and then release the boot button. In PlatformIO you should now see a new USB device appear in the ports at the bottom of the screen._
+
+        <img src="https://github.com/user-attachments/assets/89aed82f-2219-413a-801f-b91a72cd88cd" alt="usb" width="35%">
 
 
-Click the upload button in platformIO and the firmware will compile and write to the device. 
+3. Upload firmware to the _Petal Radio_
+   - _Click the upload button in platformIO and the firmware will compile and write to the device._
 
-<img src="https://github.com/user-attachments/assets/93b5edc1-b456-4999-b150-6d57d98de329" alt="upload" width="25%">
+        <img src="https://github.com/user-attachments/assets/93b5edc1-b456-4999-b150-6d57d98de329" alt="upload" width="40%">
+4. Confirm _Petal_ was programmed successfully 
+   - _After the program is finshed compiling and writing to the board you should see the same SUCCESS indicator in the output of VSCode. To confirm the firmware has been written successfully press RESET on the board and the LED should blink green three times_
 
-Once completed press reset, the onboard LED should blink three times on a reset indicating the firmware has been successfully flashed to the _Petal Radio_.
 
-![Screenshot 2024-11-19 at 1 04 40 PM](https://github.com/user-attachments/assets/e156a16a-4676-40cc-a7a2-c8be54e6bb1b)
+
+<img src="https://github.com/user-attachments/assets/e156a16a-4676-40cc-a7a2-c8be54e6bb1b" width ="100%">
 
 ## SD-Card 
  
@@ -80,6 +93,8 @@ An example is shown below with a five node network that identifies this specific
 Write the contents of (LINK TO chat-ui) to a micro-sd card and insert into the card reader on the device. This _Petal Radio is now ready to be deployed into a _Floranet_!!
 
 # Powering the Petal
+
+:warning: **NOTE**: An antenna must be plugged into the Semtech module before applying power to the device
 
 ## Power options 
 The _Petal Radio_ can be powered via the on-board micro-usb connector or the screw terminals on bottom left corner of the board.
