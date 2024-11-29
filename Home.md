@@ -6,6 +6,12 @@
   FloraNet
 </h1>
 
+## Table of Contents
+- [Home](Home)
+- [Setup Guide](Setup-Guide)
+  - [Prerequisites](Setup-Guide#prerequisites)
+  - [Installation](Setup-Guide#installation)
+
 FloraNet is an installed network of _Petal Radios_ . A user can connect to a node using its local wifi network and send messages via the web-application. Messages will then be sent throughout the network using LoRa digital modulation. 
 
 ### Petal Radio
