@@ -5,8 +5,6 @@
 - [Home](Home)
   - [Petal Radio](#petal-radio)
 - [Setting Up the Petal Radio](setting-up-the-petal-radio)
-  - [Petal Firmware](setting-up-the-petal-radio#petal-firmware)
-  - [Installation](Setup-Guide#installation)
 
 <h1>
   <img src="https://github.com/user-attachments/assets/e184cea8-a148-42a0-8760-7777ea4b0dd9" alt="FloraNet Logo" width="5%">
