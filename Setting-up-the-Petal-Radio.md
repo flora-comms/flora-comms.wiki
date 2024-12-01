@@ -117,7 +117,8 @@ Follow these steps to configure the _Petal's_ power supply.
    -  _The LVD is designed to work with 6V and 12V LiFePO4 and 12V lead-acid/AGM battery types._
 2. Place battery selection jumpers
    - _The LVD is configured by placing a jumper across the pin on the bottom row which correlates to your chosen battery and the pin above it on the top row. Pin configuration is shown in the image below._
-![petal-jumpers](https://github.com/user-attachments/assets/054bd60f-67df-4473-92a5-c45101b2d213)
+
+![batt-select](https://github.com/user-attachments/assets/db12af88-d08e-40d2-bdab-b643082ffcd9)
 
 
 :warning: **NOTE**: To disconnect the LVD circuit from the board, leave the jumper off of the battery configuration headers. This will allow for full range of the _Petal's_ power supply, which can operate with an input voltage of 3.8V to 30V. 
