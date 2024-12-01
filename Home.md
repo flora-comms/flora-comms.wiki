@@ -4,7 +4,15 @@
 ## Table of Contents
 - [Home](Home)
   - [Petal Radio](#petal-radio)
+  - [FloraNet Firmware](#floranet-firmware)
+  - [FloraNet Web-Application](#floranet-web-application)
 - [Setting Up the Petal Radio](setting-up-the-petal-radio)
+  - [Firmware](#firmware)
+  - [Powering The Petal](#powering-the-petal)
+- [Using FloraNet](using-floranet)
+  - [Installing Nodes](#installing-nodes)
+  - [Connecting To a Node](#connecting-to-a-node)
+
 
 <h1>
   <img src="https://github.com/user-attachments/assets/e184cea8-a148-42a0-8760-7777ea4b0dd9" alt="FloraNet Logo" width="5%">
