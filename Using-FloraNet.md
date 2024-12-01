@@ -17,4 +17,5 @@ We've designed FloraNet so it is compatible with any smart-phone with a modern w
 
 ## User interface
 
-<img src="https://github.com/user-attachments/assets/081ea35d-8985-477d-86ea-7c632ea0a63d" width = "40%">
+<img src="https://github.com/user-attachments/assets/3075f72c-de0c-4b66-86d7-fb4d12886d68" width = "80%">
+
