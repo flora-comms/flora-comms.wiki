@@ -75,21 +75,19 @@ Follow these steps to flash your device with the _FloraNet_ Firmware.
 
 <img src="https://github.com/user-attachments/assets/e156a16a-4676-40cc-a7a2-c8be54e6bb1b" width ="100%">
 
-## SD-Card 
+## Wrting to the SD-Card 
 
-The _Petal's_ SD-Card holds the web-application files and 
+The _Petal's_ SD-Card holds the web-application files, and other files necessary for the functionality of _FloraNet_. Follow these steps to configure your network and write these files to your _Petal's_ SD-Card.
 
 1. Open the file [LOOKUP.JSON]() in a text editor 
    - _This file contains the information to address the nodes in the FloraNet network_.
 2. Name the nodes in your network
-   - _Each_ `"KEY":"VALUE"` _JSON structure in this file represents a node in the network._
-   - Starting at key `"1"` add a new line to this file for each node in your network. 
+   - _Each_ `"KEY":"VALUE"` _pair in this file represents a node in the network._
+   - Starting at key `"1"` add a new line to this file for each node in your network, associating each numbered address with an descriptive title for the node. 
 3. Address the node you're writing to
-   - _The_ `"VALUE"` _at_ `"KEY" "0"` _is reserved to address the node that that has access to this file_.
- 
-Open the (LINK TO chat-ui) folder in VSCode, inside you will find a file titled (LINK to LOOKUP.JSON), This is where you will define the nodes in your  _FloraNet_ network. The 0th index of this JSON object is reserved to define the title of the node that you are uploading to, the remaining key-value pairs are used to give names to the nodes in your network. 
+   - _The_ `"VALUE"` _at_ `"KEY" "0"` _is reserved for the address of the node that that has access to this file. Without quotations write the number you've associated with this node in that location._
 
-An example is shown below with a five node network that identifies this specific node as the "Tower" node. each node you plan to have in your _Floranet_ will need a line in this file. 
+   - _An example is shown below with a five node network that identifies this specific node as the "Tower" node._
 
 ```cpp
 {
@@ -102,27 +100,51 @@ An example is shown below with a five node network that identifies this specific
     "6":"Meadow"
 }
 ```
+4. Write the contents of the [chat-ui]() folder to a micro-sd card and then insert the SD-card into the card reader on the device
 
-Write the contents of (LINK TO chat-ui) to a micro-sd card and insert into the card reader on the device. This _Petal Radio is now ready to be deployed into a _Floranet_!!
 
 # Powering the Petal
-
 :warning: **NOTE**: An antenna must be plugged into the Semtech module before applying power to the device
 
 ## Power options 
-The _Petal Radio_ can be powered via the on-board micro-usb connector or the screw terminals on bottom left corner of the board.
+The _Petal Radio_ can be powered via the on-board micro-usb connector or the screw terminal connector on bottom left corner of the board. It also contains a built in Low Voltage Disconnect (LVD) circuit to protect connected battery cells. If powering the _Peta_ via the USB connector the LVD will not be in use.
 
 ![power-options](https://github.com/user-attachments/assets/f23903cf-e690-4172-b07d-6a931f29c835)
+Follow these steps to configure the _Petal's_ power supply.
 
-The _Petal_ has an incorporated Low Voltage Disconnect (LVD) to protect connected battery cells. This will disconnect the device when the batteries reach a low voltage and reconnect it when the batteries have charged sufficiently. The LVD is designed to work with 6V and 12V LiFePO4/Lithium and 12V lead-acid/AGM battery types. The LVD is configured by placing a jumper across the pin on the bottom row which correlates to your chosen battery and the pin above it on the top row. Pin configuration is shown in the image below.
-
+1. Choose your battery's chemical composition and voltage
+   -  _The LVD is designed to work with 6V and 12V LiFePO4 and 12V lead-acid/AGM battery types._
+2. Place battery selection jumpers
+   - _The LVD is configured by placing a jumper across the pin on the bottom row which correlates to your chosen battery and the pin above it on the top row. Pin configuration is shown in the image below._
 ![petal-jumpers](https://github.com/user-attachments/assets/054bd60f-67df-4473-92a5-c45101b2d213)
 
-Though _Petals_ LVD works with the three provided battery options, leaving the jumper off of the board will disconnect the LVD circuit and the board can be powered by any voltage from 3.8V to 30V.
+
+:warning: **NOTE**: To disconnect the LVD circuit from the board, leave the jumper off of the battery configuration headers. This will allow for full range of the _Petal's_ power supply, which can operate with an input voltage of 3.8V to 30V. 
+
 
 ## Solar power
 
-The _Petal Radio_ has been designed to be used in off-grid installations powered by battery banks and solar panels. Below are some resources and guidelines for appropriately sizing the battery bank capacity and choosing a solar panel for your petal installation. We recommend choosing one of the three battery configurations designed to work with the LVD and a solar panel that has an open circuit voltage greater than the battery bank voltage, along with a charge controller suitable for your chosen batteries chemical composition. 
+The _Petal Radio_ has been designed to be used in off-grid installations powered by battery banks and solar panels. Use the resources and guidelines below to assist in choosing your batteries and solar panel.
+
+1. Begin by visiting the web-page https://pvwatts.nrel.gov
+   -  _we will use this as a resource to find the average daily sun-hours(KWh/m^2/day) for a given location._
+2. Enter in your location and visit results page using default settings
+3. Obtain solar radiation data
+   - _It is best practice to design your solar installation for worst case scenario, make note of the sun-hours for the month with the lowest value_
+   - _Below is a screenshot of the solar data at Camosun College, Interurban Campus  In Victoria, BC, Canada. January has the lowest average sun-hours per day with a value of 1.51, we will use this number in further steps_
+
+   ![Screenshot 2024-11-27 at 7 01 22 PM](https://github.com/user-attachments/assets/bf0f8d19-bec8-4e99-bcb6-9245c8e20814)
+4. Open the [Petal Solar Calculator]() and fill in parameters
+   -  _The spreadsheet has the following parameters_
+      - _Duty Cycle - This is the percentage of time the Petal will actively be in use. ie. connected and sending messages to other nodes_ 
+      - _Sun Hours - This is the value we found from https://pvwatts.nrel.gov_
+      - _No Charge life - This is the amount of days you would like the Petal to remain powered given a situation where the solar panel is not producing any charge_
+      - _Battery Bank Voltage - The voltage of your chosen battery bank configuration_
+5. 
+ 
+
+
+for appropriately sizing the battery bank capacity and choosing a solar panel for your petal installation. We recommend choosing one of the three battery configurations designed to work with the LVD and a solar panel that has an open circuit voltage greater than the battery bank voltage, along with a charge controller suitable for your chosen batteries chemical composition. 
 
 Begin by visiting the web-page https://pvwatts.nrel.gov , we will use this as a resource to find the average daily sun-hours(KWh/m^2/day) for a given location. Enter in your location and click through to the results page using the default system settings. I've provided an example below for the Camosun College interurban campus in Victoria, BC, Canada. 
 
