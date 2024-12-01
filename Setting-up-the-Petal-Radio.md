@@ -110,6 +110,7 @@ The _Petal's_ SD-Card holds the web-application files, and other files necessary
 The _Petal Radio_ can be powered via the on-board micro-usb connector or the screw terminal connector on bottom left corner of the board. It also contains a built in Low Voltage Disconnect (LVD) circuit to protect connected battery cells. If powering the _Peta_ via the USB connector the LVD will not be in use.
 
 ![power-options](https://github.com/user-attachments/assets/f23903cf-e690-4172-b07d-6a931f29c835)
+
 Follow these steps to configure the _Petal's_ power supply.
 
 1. Choose your battery's chemical composition and voltage
@@ -140,28 +141,11 @@ The _Petal Radio_ has been designed to be used in off-grid installations powered
       - _Sun Hours - This is the value we found from https://pvwatts.nrel.gov_
       - _No Charge life - This is the amount of days you would like the Petal to remain powered given a situation where the solar panel is not producing any charge_
       - _Battery Bank Voltage - The voltage of your chosen battery bank configuration_
-5. 
- 
+5. Utilize Recommeded Values
+   - _The spreadsheet will provide you with three recomendations_
+      - _Minimum Solar Panel Voltage_
+      - _Minimum battery bank capacity_
+      - _Minimum solar panel wattage_
 
-
-for appropriately sizing the battery bank capacity and choosing a solar panel for your petal installation. We recommend choosing one of the three battery configurations designed to work with the LVD and a solar panel that has an open circuit voltage greater than the battery bank voltage, along with a charge controller suitable for your chosen batteries chemical composition. 
-
-Begin by visiting the web-page https://pvwatts.nrel.gov , we will use this as a resource to find the average daily sun-hours(KWh/m^2/day) for a given location. Enter in your location and click through to the results page using the default system settings. I've provided an example below for the Camosun College interurban campus in Victoria, BC, Canada. 
-
-![Screenshot 2024-11-27 at 7 01 22 PM](https://github.com/user-attachments/assets/bf0f8d19-bec8-4e99-bcb6-9245c8e20814)
-
-It is best practice to design your solar installation for worst case scenario so it will remain powered throughout the times of the year with the least amount of sun-light. Make note of the value for the month with the lowest average sun-hours, for our example it is January with a value of 1.51.
-
-Next open the (LINK TO SOLAR SPREADSHEET), this spreadsheet will provide some basic calculations to get you started on sizing the capacity of your battery bank and choosing a solar panel to charge the batteries. Each solar installation is different and each component in the system will have different inefficiencies and losses associated with it. As it is not feasible to provide analysis for every solar panel, battery bank, and charge controller on the market take these calculations as a bare minimum and scale the values up given your chosen equipment. 
-
-The spreadsheet has three inputs:
-
-* Duty Cycle - This is the percentage of time the _Petal_ will actively be in use. _ie. connected and sending messages to other nodes_
-* Sun Hours - This is the value we found from https://pvwatts.nrel.gov
-* No Charge life - This is the amount of days you would like the _Petal_ to remain powered given a situation where the solar panel is not producing any charge
-
-With these values filled in you will be provided a minimum battery capacity and a minimum solar panel wattage. As noted these are approximations and there are no losses accounted for in the calculations so we recommend you BLANK.
-
-
-
+:warning: **NOTE**: The provided calculations are to be used as a starting point for designing a solar panel power supply for the _Petal_. A given location or piece of equipment in your setup may have additional design considerations.  
 
