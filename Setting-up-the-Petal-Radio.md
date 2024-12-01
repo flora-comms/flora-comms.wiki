@@ -76,6 +76,16 @@ Follow these steps to flash your device with the _FloraNet_ Firmware.
 <img src="https://github.com/user-attachments/assets/e156a16a-4676-40cc-a7a2-c8be54e6bb1b" width ="100%">
 
 ## SD-Card 
+
+The _Petal's_ SD-Card holds the web-application files and 
+
+1. Open the file [LOOKUP.JSON]() in a text editor 
+   - _This file contains the information to address the nodes in the FloraNet network_.
+2. Name the nodes in your network
+   - _Each_ `"KEY":"VALUE"` _JSON structure in this file represents a node in the network._
+   - Starting at key `"1"` add a new line to this file for each node in your network. 
+3. Address the node you're writing to
+   - _The_ `"VALUE"` _at_ `"KEY" "0"` _is reserved to address the node that that has access to this file_.
  
 Open the (LINK TO chat-ui) folder in VSCode, inside you will find a file titled (LINK to LOOKUP.JSON), This is where you will define the nodes in your  _FloraNet_ network. The 0th index of this JSON object is reserved to define the title of the node that you are uploading to, the remaining key-value pairs are used to give names to the nodes in your network. 
 
