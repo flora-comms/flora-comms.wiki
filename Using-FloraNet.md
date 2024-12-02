@@ -11,16 +11,19 @@ When installing petal nodes the two main considerations are range between othe n
 3. Look for Sunny spots
     - _Petal nodes are designed to run off of solar power, look for open clearings to install your nodes and install them south facing in the northern hemisphere and north facing in the southern hemisphere_
 
-<img src = "https://github.com/user-attachments/assets/302ffe55-0217-4676-9826-00ed365fe41f" width = "50%">
+<img src = "https://github.com/user-attachments/assets/302ffe55-0217-4676-9826-00ed365fe41f" width = "40%">
 
 - _figure # - Range testing plotted in GPS application_
 
+<br>
 
 ### Enclosures
 1. Indoor Installations
     - _For indoor installaations or when prototyping with the Petal Radio we have developed a 3d printable enclosure. The [STL file]() for this enclosure can be found in the hardware folder_
 2. Outdoor installations
     - _Petal Radios inastalled outdoors need to enclosed in a water proof enclosure, we advise the enclosure that houses the Petal as any connectors for penetrations to the enclosure comply with requirements for IP67 ingress protection_
+
+<br>
 
 ## Connecting to a node
 We've designed FloraNet so it is compatible with any smart-phone with a modern web-browser. Follow these steps to connect to node and begin messaging.
@@ -36,6 +39,8 @@ We've designed FloraNet so it is compatible with any smart-phone with a modern w
 <img src="https://github.com/user-attachments/assets/c806ed32-8543-42b0-a421-986e90a2ea76" alt="floranet-qr-code" width="45%">
 
 :warning: **NOTE**: The web-application will close the connection to reserve the nodes battery after five minutes of innactivity. In the event of a timeout repeat steps one and two to reconnect to the node.
+
+<br>
 
 ## User interface
 
