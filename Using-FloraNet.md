@@ -10,6 +10,7 @@ When installing petal nodes the two main considerations are range between othe n
 3. Look for Sunny spots
     - _Petal nodes are designed to run off of solar power, look for open clearings to install your nodes and install them south facing in the northern hemisphere and north facing in the southern hemisphere_
 
+![Screenshot_20240609_202226_Gaia GPS(1)](https://github.com/user-attachments/assets/302ffe55-0217-4676-9826-00ed365fe41f)
 
 
 ### Enclosures
