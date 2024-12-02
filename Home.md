@@ -1,5 +1,8 @@
+# FloraNet User Manual
 
 ![floranet-hierarchy](https://github.com/user-attachments/assets/95fc262e-be3e-42b9-8de7-18b1926aaf2f)
+
+_Figure #1 - FloraNet Architecture_
 
 ## Table of Contents
 - [Home](Home)
