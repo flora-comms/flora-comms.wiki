@@ -7,13 +7,21 @@ When installing petal nodes the two main considerations are range between othe n
     - _The range of a Petal Radio will be greatly increased by installing nodes within line of sight of eachother_ 
 2. Perform Range testing
     - _Have one person at a proposed node location, and another person walk away from the node sending messages every 50m until you are no longer reliably transceiving messages_
+    - _Use a GPS application to plot successful and unsuccessful transmissions to analyze further in the future, see figure # for an example of this_
 3. Look for Sunny spots
     - _Petal nodes are designed to run off of solar power, look for open clearings to install your nodes and install them south facing in the northern hemisphere and north facing in the southern hemisphere_
 
-![Screenshot_20240609_202226_Gaia GPS(1)](https://github.com/user-attachments/assets/302ffe55-0217-4676-9826-00ed365fe41f)
+<img src = "https://github.com/user-attachments/assets/302ffe55-0217-4676-9826-00ed365fe41f" width = "50%">
+
+- _figure # - Range testing plotted in GPS application_
 
 
 ### Enclosures
+1. Indoor Installations
+    - _For indoor installaations or when prototyping with the Petal Radio we have developed a 3d printable enclosure. The [STL file]() for this enclosure can be found in the hardware folder_
+2. Outdoor installations
+    - _Petal Radios inastalled outdoors need to enclosed in a water proof enclosure, we advise the enclosure that houses the Petal as any connectors for penetrations to the enclosure comply with requirements for IP67 ingress protection_
+
 ## Connecting to a node
 We've designed FloraNet so it is compatible with any smart-phone with a modern web-browser. Follow these steps to connect to node and begin messaging.
 
