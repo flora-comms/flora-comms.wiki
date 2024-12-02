@@ -75,7 +75,9 @@ Follow these steps to flash your device with the _FloraNet_ Firmware.
 
 <img src="https://github.com/user-attachments/assets/e156a16a-4676-40cc-a7a2-c8be54e6bb1b" width ="100%">
 
-## Wrting to the SD-Card 
+<br>
+
+## Writing to the SD-Card 
 
 The _Petal's_ SD-Card holds the web-application files, and other files necessary for the functionality of _FloraNet_. Follow these steps to configure your network and write these files to your _Petal's_ SD-Card.
 
@@ -102,6 +104,7 @@ The _Petal's_ SD-Card holds the web-application files, and other files necessary
 ```
 4. Write the contents of the [chat-ui]() folder to a micro-sd card and then insert the SD-card into the card reader on the device
 
+<br>
 
 # Powering the Petal
 :warning: **NOTE**: An antenna must be plugged into the Semtech module before applying power to the device
@@ -123,6 +126,7 @@ Follow these steps to configure the _Petal's_ power supply.
 
 :warning: **NOTE**: To disconnect the LVD circuit from the board, leave the jumper off of the battery configuration headers. This will allow for full range of the _Petal's_ power supply, which can operate with an input voltage of 3.8V to 30V. 
 
+<br>
 
 ## Solar power
 

@@ -1,5 +1,17 @@
 ## Installing Nodes
+We've tested various Semtech SX1262 based LoRa devices in the forests of the pacific northwest and confirmed that even through the dense trees we were able to transmit and receive messages upwards of a kilometer.
 ### Placement
+When installing petal nodes the two main considerations are range between othe nodes, and available sunlight. Following are some tips to consider when scouting out node locations.
+
+1. Look for high points using topographical maps
+    - _The range of a Petal Radio will be greatly increased by installing nodes within line of sight of eachother_ 
+2. Perform Range testing
+    - _Have one person at a proposed node location, and another person walk away from the node sending messages every 50m until you are no longer reliably transceiving messages_
+3. Look for Sunny spots
+    - _Petal nodes are designed to run off of solar power, look for open clearings to install your nodes and install them south facing in the northern hemisphere and north facing in the southern hemisphere_
+
+
+
 ### Enclosures
 ## Connecting to a node
 We've designed FloraNet so it is compatible with any smart-phone with a modern web-browser. Follow these steps to connect to node and begin messaging.
@@ -17,6 +29,15 @@ We've designed FloraNet so it is compatible with any smart-phone with a modern w
 :warning: **NOTE**: The web-application will close the connection to reserve the nodes battery after five minutes of innactivity. In the event of a timeout repeat steps one and two to reconnect to the node.
 
 ## User interface
+
+We've designed the user interface to be intuitive for any user that loads it on their phone. To accomplish this we designed it resemble what is seen on most modern messaging application.
+
+1. Send messages
+    - _The maximum message length of messages in FloraNet is 251 characters, the input field will stop accepting characters when that number is reached_
+2. Receive messages
+    - _Scroll up in the chat window to reveal previous messages, the chat history is stored on the SD-card so FloraNet will retain messages after power-cycles_
+3. Send an SOS message 
+    - _Pressing the SOS button will prompt user to confirm before the message is sent, SOS messages will appear red in the chat, Alerting the rest of the network of an emergency at the node that sent it_
 
 <img src="https://github.com/user-attachments/assets/3075f72c-de0c-4b66-86d7-fb4d12886d68" width = "90%">
 
