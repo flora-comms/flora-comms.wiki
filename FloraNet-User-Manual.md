@@ -3,7 +3,7 @@
 _Figure #1 - FloraNet Architecture_
 
 ## Table of Contents
-- [Home](Home)
+- [FloraNet User Manual](floranet-user-manual)
   - [FloraNet](Home#floranet)
     - [Petal Radio](Home#petal-radio)
     - [FloraNet Firmware](Home#floranet-firmware)
