@@ -3,9 +3,10 @@
 
 ## Table of Contents
 - [Home](Home)
-  - [Petal Radio](Home#petal-radio)
-  - [FloraNet Firmware](Home#floranet-firmware)
-  - [FloraNet Web-Application](Home#floranet-web-application)
+  - [FloraNet](Home#floranet)
+    - [Petal Radio](Home#petal-radio)
+    - [FloraNet Firmware](Home#floranet-firmware)
+    - [FloraNet Web-Application](Home#floranet-web-application)
 - [Setting Up the Petal Radio](setting-up-the-petal-radio)
   - [Firmware](setting-up-the-petal-radio#firmware)
     - [Creating the Build Environment](setting-up-the-petal-radio#creating-the-build-environment)
@@ -26,7 +27,8 @@
   <img src="https://github.com/user-attachments/assets/e184cea8-a148-42a0-8760-7777ea4b0dd9" alt="FloraNet Logo" width="5%">
   FloraNet
 </h1>
-FloraNet is an installed network of _Petal Radios_ . A user can connect to a node using its local wifi network and send messages via the web-application. Messages will then be sent throughout the network using LoRa digital modulation. 
+
+FloraNet is an installed network of _Petal Radio's_. A user can connect to a node using its local wifi network and send messages via the web-application. Messages will then be sent throughout the network using LoRa digital modulation. 
 
 ### Petal Radio
 The _Petal Radio_ is a digital radio that uses a ESP-32-S3 as a microprocessor and Semtech SX1262 based module as its radio transceiver. All schematics, board files, and other information on the _Petal Radio_ can be found in the [Hardware](LINK TO HARDWARE) folder.
