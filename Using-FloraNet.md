@@ -24,6 +24,8 @@ _Figure 8 - Range testing plotted in GPS application._
     - _Petal Radios installed outdoors need to enclosed in a water proof enclosure. We advise the enclosure that houses the Petal along any connectors used for penetrations comply with the requirements for IP67 ingress protection_.
 
 <img src="https://github.com/user-attachments/assets/79ee0d16-e90f-43b8-8b6f-9fd3f0572240" width = "55%">
+
+Figure 9 - 3d Printed enclosure along with an example of a outdoor enclosure for the _Petal Radio_.
  
 <br>
 
@@ -35,14 +37,14 @@ We've designed FloraNet so it is compatible with any smart-phone with a modern w
 
 <img src="https://github.com/user-attachments/assets/4d633a1c-3848-4565-9c9d-e41caf0843a5" alt="floranet_wifi" width="50%">
 
-_Figure 9 - FloraNet Access Point_. 
+_Figure 10 - FloraNet Access Point_. 
 
 2. Launch the web-application.
-    - _The web-application can be accessed by vising floranet.local in your phones web-browser or by scanning the QR-code in Figure 10._
+    - _The web-application can be accessed by vising floranet.local in your phones web-browser or by scanning the QR-code in Figure 11._
 
 <img src="https://github.com/user-attachments/assets/c806ed32-8543-42b0-a421-986e90a2ea76" alt="floranet-qr-code" width="40%">
 
-_Figure 10 - floranet.local QR-code._
+_Figure 11 - floranet.local QR-code._
 
 :warning: **NOTE**: The web-application will close the connection to reserve the nodes battery after five minutes of inactivity. In the event of a timeout repeat steps one and two to reconnect to the node.
 
@@ -61,5 +63,5 @@ We've designed the user interface to be intuitive for any user that loads it on 
 
 <img src="https://github.com/user-attachments/assets/3075f72c-de0c-4b66-86d7-fb4d12886d68" width = "90%">
 
-_Figure 11 - FloraNet Web Application_.
+_Figure 12 - FloraNet Web Application_.
 
