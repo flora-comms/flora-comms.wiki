@@ -22,6 +22,8 @@ _Figure 8 - Range testing plotted in GPS application._
     - _For indoor installations or when prototyping with the Petal Radio we have developed a 3d printable enclosure. The [STL file]() for this enclosure can be found in the hardware folder_
 2. Installations for ourdoor locations.
     - _Petal Radios installed outdoors need to enclosed in a water proof enclosure. We advise the enclosure that houses the Petal along any connectors used for penetrations comply with the requirements for IP67 ingress protection_.
+
+<img src="https://github.com/user-attachments/assets/79ee0d16-e90f-43b8-8b6f-9fd3f0572240" width = "55%">
  
 <br>
 
