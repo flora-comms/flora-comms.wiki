@@ -16,7 +16,7 @@ When installing petal nodes the two main considerations are range between other 
 <figure>
 <img src = "https://github.com/user-attachments/assets/302ffe55-0217-4676-9826-00ed365fe41f" width = "40%">
 
-<figcaption><b>Figure 8 - Range testing plotted in GPS application.</b><figcaption>
+<figcaption><b>Figure 8 - Range testing plotted in GPS application. All colour pins denote the successful transmission and acknowledgement of a message. The green pins note open areas with south facing solar irradiation.</b><figcaption>
 </figure>
 
 ### Enclosure
