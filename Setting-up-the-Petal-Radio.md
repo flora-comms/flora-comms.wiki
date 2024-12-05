@@ -9,7 +9,7 @@ This repository contains the Petal Radio's firmware and all the necessary files 
 We've developed FloraNet using the PlatformIO extension in Visual Studio code (VSCode). Follow these steps to setup the build environment.
 
 1. [Download and install](https://code.visualstudio.com/download) VSCode on your computer.
-2. [Install](https://platformio.org/install/ide?install=vscode) PlatformIO from the VSCode. Extension Manager
+2. [Install](https://platformio.org/install/ide?install=vscode) PlatformIO from the VSCode Extension Manager
 3. Open the [Firmware]() Folder in VSCode.
    - _This folder contains a  platform.ini file, PlatformIO will recognize this and setup the rest of the build environment for you._
 
