@@ -29,27 +29,15 @@ _Figure 1 - FloraNet Architecture_
   FloraNet
 </h1>
 
-FloraNet is an installed network of _Petal Radio's_. A user can connect to a node using its local wifi network and send messages via the web-application. Messages will then be sent throughout the network using LoRa digital modulation. 
+FloraNet is an installed network of our custom hardware, the Petal Radio. A user can go to a Petal Radio node and press the button to activate it. Using the smartphone already in their pocket, they connect to the FloraNet Wi-Fi network and scan the QR code on the node. This brings them to our intuitive messaging web application in their browser where they can send and receive messages with other Petal nodes or emergency services using LoRa (“Long Range”) radio. FloraNet is a completely off-grid and user-friendly wide area communication solution that works with any smartphone, installed for a fraction of the cost of a cell network upgrade.
 
 ### Petal Radio
-The _Petal Radio_ is a digital radio that uses a ESP-32-S3 as a microprocessor and Semtech SX1262 based module as its radio transceiver. All schematics, board files, and other information on the _Petal Radio_ can be found in the [Hardware](LINK TO HARDWARE) folder.
+The Petal Radio is a digital radio that uses a ESP-32-S3 as a microprocessor and Semtech SX1262 based module as its radio transceiver. All schematics, board files, and other information on the Petal Radio can be found in the [hardware](https://github.com/flora-comms/flora-hardware/petal-v0_0) folder.
 
 ### FloraNet Firmware
 
-We've written custom [firmware](LINK TO FIRMWARE FOLDER) for the _Petal Radio's_, It handles tasks such as power management, the messaging protocol, and serving the web application. We are running [FreeRTOS](https://github.com/FreeRTOS) to manage these tasks and have used the [Espressif core library](https://github.com/espressif) to setup our hardware. To communicate with our radio transceiver we've made use of the [RadioLib Library](https://github.com/jgromes/RadioLib) and to serve the web-application and establish a web-socket with the client we've used the [ESPAsyncWebServer Library](https://github.com/me-no-dev/ESPAsyncWebServer).
+We've written custom [firmware](https://github.com/flora-comms/flora-software/firmware) for the _Petal Radio's_, It handles tasks such as power management, the messaging protocol, and serving the web application. We are running [FreeRTOS](https://github.com/FreeRTOS) to manage these tasks and have used the [Espressif core library](https://github.com/espressif) to setup our hardware. To communicate with our radio transceiver we've made use of the [RadioLib Library](https://github.com/jgromes/RadioLib) and to serve the web-application and establish a web-socket with the client we've used the [ESPAsyncWebServer Library](https://github.com/me-no-dev/ESPAsyncWebServer).
 
 ### FloraNet Web-Application
 
 Users can access _FlorNet_ and send messages to other nodes by using the [Web Application](LINK TO WEB-APP FOLDER) we have developed. To limit file size and ensure compatibility across different browsers we have written the application using vanilla javascript, HTML and CSS. 
-
-
-
-
-
-
-
-
-
-
-
-

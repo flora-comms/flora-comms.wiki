@@ -1,6 +1,8 @@
 ## Installing Nodes
-We've tested various Semtech SX1262 based LoRa devices in the forests of the Pacific northwest and confirmed that even through the dense trees they were able to transmit and receive messages upwards of a kilometer.
+We've tested various Semtech SX1262-based LoRa devices in the forests of the Pacific Northwest and confirmed that even through the dense trees they were able to transmit and receive messages upwards of a kilometer.
+
 ### Placement
+
 When installing petal nodes the two main considerations are range between other nodes and available sunlight. Below are some tips to consider when scouting out node locations.
 
 1. Look for high points using topographical maps.
@@ -11,57 +13,65 @@ When installing petal nodes the two main considerations are range between other 
 3. Look for sunny locations.
     - _Petal nodes are designed to run off of solar power, look for open clearings to install your nodes and install them south facing in the northern hemisphere and north facing in the southern hemisphere_.
 
+<figure>
 <img src = "https://github.com/user-attachments/assets/302ffe55-0217-4676-9826-00ed365fe41f" width = "40%">
 
-_Figure 8 - Range testing plotted in GPS application._
-
-<br>
+<figcaption><b>Figure 8 - Range testing plotted in GPS application.</b><figcaption>
+</figure>
 
 ### Enclosures
-1. Installations for indoor locations.
-    - _For indoor installations or when prototyping with the Petal Radio we have developed a 3d printable enclosure. The [STL file]() for this enclosure can be found in the hardware folder_
-2. Installations for ourdoor locations.
-    - _Petal Radios installed outdoors need to enclosed in a water proof enclosure. We advise the enclosure that houses the Petal along any connectors used for penetrations comply with the requirements for IP67 ingress protection_.
 
+1. Installations for indoor locations.
+    - _For indoor installations or when prototyping with the Petal Radio we have developed a 3d printable enclosure. The STL files for this enclosure can be found in the hardware folder._
+
+2. Installations for outdoor locations.
+    - _Petal Radios installed outdoors need to enclosed in a water proof enclosure. We advise the enclosure that houses the Petal along any connectors used for penetrations comply with the requirements for IP67 ingress protection_.
+    - _Wire an external normally-open button outside the enclosure to the terminal next to the USER button on the Petal so that the enclosure can remain water-tight._
+
+<figure>
 <img src="https://github.com/user-attachments/assets/79ee0d16-e90f-43b8-8b6f-9fd3f0572240" width = "55%">
 
-Figure 9 - 3d Printed enclosure along with an example of a outdoor enclosure for the _Petal Radio_.
- 
-<br>
+<figcaption><b>Figure 9 - 3D-printed enclosure along with an example of an outdoor enclosure for the Petal Radio.</b></figcaption>
+</figure>
 
 ## Connecting to a Node
+
 We've designed FloraNet so it is compatible with any smart-phone with a modern web-browser. Follow these steps to connect to a node and begin messaging.
 
-1. Connect to the Node.
-    - _Each Petal node is equipped with a button to initiate the local wifi access point, press this button and then connect to the network called FloraNet._
+1. Press the Wi-Fi activation button.
+    - _Each Petal node is equipped with a button to wake it up from sleep and start the Wi-Fi network._
 
+2. Connect to the _FloraNet_ Wi-Fi access point using a smartphone or desktop.
+
+<figure>
 <img src="https://github.com/user-attachments/assets/4d633a1c-3848-4565-9c9d-e41caf0843a5" alt="floranet_wifi" width="50%">
+<figcaption><b>Figure 10 - FloraNet Access Point.</b></figcaption>
+</figure> 
 
-_Figure 10 - FloraNet Access Point_. 
+3. Scan the QR code shown in **Figure 11** or navigate to _floranet.local_ in your web browser to launch the web app.
 
-2. Launch the web-application.
-    - _The web-application can be accessed by vising floranet.local in your phones web-browser or by scanning the QR-code in Figure 11._
-
+<figure>
 <img src="https://github.com/user-attachments/assets/c806ed32-8543-42b0-a421-986e90a2ea76" alt="floranet-qr-code" width="40%">
 
-_Figure 11 - floranet.local QR-code._
+<figcaption><b>Figure 11 - floranet.local QR-code.</b></figcaption>
+</figure>
 
-:warning: **NOTE**: The web-application will close the connection to reserve the nodes battery after five minutes of inactivity. In the event of a timeout repeat steps one and two to reconnect to the node.
-
-<br>
+:warning: **NOTE**: The web-application will close the connection to reserve the nodes battery after five minutes of inactivity. In the event of a timeout, repeat the above steps to reconnect to the node.
 
 ## User interface
 
 We've designed the user interface to be intuitive for any user that loads it on their phone. To accomplish this we designed it to resemble what is seen on most modern messaging applications. Below are some features of the web-application.
 
 1. Send messages messages to other nodes in the network.
-    - _The maximum message length in FloraNet is 251 characters, the input field will stop accepting characters when that number is reached._
+    - _The maximum message length in FloraNet is 251 characters. The input field will stop accepting characters when that number is reached._
 2. Receive messages from other nodes in the network.
-    - _Scroll up in the chat window to reveal previous messages, the chat history is stored on the SD-card so FloraNet will retain messages after power-cycles._
+    - _Scroll up in the chat window to reveal previous messages. The chat history is stored on the SD-card so FloraNet will retain messages after power-cycles._
 3. Send an SOS message to call for help.
     - _Pressing the SOS button will prompt users to confirm before the message is sent. SOS messages will appear red in the chat, alerting the rest of the network of an emergency at the node that sent it._
 
-<img src="https://github.com/user-attachments/assets/3075f72c-de0c-4b66-86d7-fb4d12886d68" width = "90%">
+<figure>
+<img src="https://github.com/user-attachments/assets/3075f72c-de0c-4b66-86d7-fb4d12886d68" width = "80%">
 
-_Figure 12 - FloraNet Web Application_.
+<figcaption><b>Figure 12 - FloraNet Web Application</b></figcaption>
+</figure>
 
