@@ -11,7 +11,7 @@ When installing petal nodes the two main considerations are range between other 
     - _Have one person at a proposed node location, and another person walk away from the node sending messages every 50m until you are no longer reliably transceiving messages_.
     - _Use a GPS application to plot successful and unsuccessful transmissions to analyze further in the future, see Figure 8 for an example of this_.
 3. Look for sunny locations.
-    - _Petal nodes are designed to run off of solar power, look for open clearings to install your nodes and install them south facing in the northern hemisphere and north facing in the southern hemisphere_.
+    - _Petal nodes are designed to run off of solar power and batteries. Look for open clearings to install your nodes and install them south facing in the northern hemisphere and north facing in the southern hemisphere_.
 
 <figure>
 <img src = "https://github.com/user-attachments/assets/302ffe55-0217-4676-9826-00ed365fe41f" width = "40%">
@@ -19,14 +19,19 @@ When installing petal nodes the two main considerations are range between other 
 <figcaption><b>Figure 8 - Range testing plotted in GPS application.</b><figcaption>
 </figure>
 
-### Enclosures
+### Enclosure
 
-1. Installations for indoor locations.
-    - _For indoor installations or when prototyping with the Petal Radio we have developed a 3d printable enclosure. The STL files for this enclosure can be found in the hardware folder._
+The Petal Radio should be kept in an enclosure to protect it from the elements. We've made some recommendations below.
 
-2. Installations for outdoor locations.
-    - _Petal Radios installed outdoors need to enclosed in a water proof enclosure. We advise the enclosure that houses the Petal along any connectors used for penetrations comply with the requirements for IP67 ingress protection_.
-    - _Wire an external normally-open button outside the enclosure to the terminal next to the USER button on the Petal so that the enclosure can remain water-tight._
+#### Indoor Installations
+
+For indoor installations or when prototyping with the Petal Radio, we developed a 3D-printable enclosure. The STL files for this enclosure can be found [here](https://github.com/flora-comms/flora-hardware/tree/main/petal-v0_0/enclosure).
+
+#### Outdoor Installations
+
+Petal Radios installed outdoors need to enclosed in a water proof enclosure. We advise the enclosure that houses the Petal along any connectors used for penetrations comply with IP67 or an equivalent standard.
+
+Wire an external normally-open button outside the enclosure to the terminal next to the USER button on the Petal so that the enclosure can remain water-tight.
 
 <figure>
 <img src="https://github.com/user-attachments/assets/79ee0d16-e90f-43b8-8b6f-9fd3f0572240" width = "55%">
