@@ -85,7 +85,7 @@ Follow these steps to flash your device with the FloraNet Firmware.
       
 
 4. Confirm Petal was programmed successfully. 
-   - _After the program is finished compiling and writing to the board you should see the same SUCCESS indicator shown in Figure 4 in the output of VSCode. To confirm the firmware has been written successfully, press RESET on the board. The LED should blink green three times._
+   - _After the program is finished compiling and writing to the board you should see the same SUCCESS indicator shown in **Figure 4** in the output of VSCode. To confirm the firmware has been written successfully, press RESET on the board. The LED should blink green three times._
    <figure>
       <img src="https://github.com/user-attachments/assets/e156a16a-4676-40cc-a7a2-c8be54e6bb1b" width ="100%">
       <figcaption><b>Figure 4 - Successful compilation and upload message.</b></figcaption>
@@ -174,9 +174,6 @@ The Petal Radio has been designed to be used in off-grid installations powered b
    - _It is best practice to design your solar installation for the worst case scenario, make note of the sun-hours for the month with the lowest averge value of sun-hours per day._
    - _**Figure 7** shows solar radiation data at Camosun College, Interurban Campus  in Victoria, BC, Canada. January has the lowest average sun-hours per day with a value of 1.51 sun-hours, we will use this number in further steps._
 
-![Screen Shot 2024-12-06 at 10 44 33 AM](https://github.com/user-attachments/assets/ba0f21b3-7971-40b6-a996-9eba4182e7f8)
-
-
 <figure>
 <img src=https://github.com/user-attachments/assets/bf0f8d19-bec8-4e99-bcb6-9245c8e20814>
 <figcaption><b>Figure 7 - Camosun College solar radiation data.</b></figcaption>
@@ -194,4 +191,4 @@ The Petal Radio has been designed to be used in off-grid installations powered b
       - _**Minimum solar panel wattage** - The minimum solar panel wattage output **AFTER** the charge controller._
       - _**Minimum battery bank capacity** - The minimum mAh your battery bank should be_.
 
-:warning: **NOTE**: The provided calculations are to be used as a starting point for designing a solar panel power supply for the Petal. A given location or piece of equipment in your setup may have additional design considerations.  
+:warning: **NOTE**: The provided calculations are to be used as a starting point for designing a solar panel power supply for the _Petal_. A given location or piece of equipment in your setup may have additional design considerations.  

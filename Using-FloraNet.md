@@ -9,9 +9,9 @@ When installing petal nodes the two main considerations are range between other 
     - _The range of a Petal Radio will be greatly increased by installing nodes within line of sight of each other_.
 2. Perform range testing.
     - _Have one person at a proposed node location, and another person walk away from the node sending messages every 50m until you are no longer reliably transceiving messages_.
-    - _Use a GPS application to plot successful and unsuccessful transmissions to analyze further in the future, see Figure 8 for an example of this_.
+    - _Use a GPS application to plot successful and unsuccessful transmissions to analyze further in the future, see **Figure 8** for an example of this_.
 3. Look for sunny locations.
-    - _Petal nodes are designed to run off of solar power and batteries. Look for open clearings to install your nodes and install them south facing in the northern hemisphere and north facing in the southern hemisphere_.
+    - _Petal nodes are designed to run off of solar power and batteries. Look for open clearings to install your nodes and install the solar panel south facing in the northern hemisphere and north facing in the southern hemisphere_.
 
 <figure>
 <img src = "https://github.com/user-attachments/assets/302ffe55-0217-4676-9826-00ed365fe41f" width = "40%">
@@ -29,7 +29,7 @@ For indoor installations or when prototyping with the Petal Radio, we developed 
 
 #### Outdoor Installations
 
-Petal Radios installed outdoors need to enclosed in a water proof enclosure. We advise the enclosure that houses the Petal along any connectors used for penetrations comply with IP67 or an equivalent standard.
+Petal Radios installed outdoors need to be enclosed in a water proof enclosure. We advise the enclosure that houses the Petal along any connectors used for penetrations comply with IP67 or an equivalent standard.
 
 Wire an external normally-open button outside the enclosure to the terminal next to the USER button on the Petal so that the enclosure can remain water-tight.
 
@@ -41,7 +41,7 @@ Wire an external normally-open button outside the enclosure to the terminal next
 
 ## Connecting to a Node
 
-We've designed FloraNet so it is compatible with any smart-phone with a modern web-browser. Follow these steps to connect to a node and begin messaging.
+We've designed _FloraNet_ so it is compatible with any smart-phone with a modern web-browser. Follow these steps to connect to a node and begin messaging.
 
 1. Press the Wi-Fi activation button.
     - _Each Petal node is equipped with a button to wake it up from sleep and start the Wi-Fi network._
