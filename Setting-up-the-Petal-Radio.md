@@ -192,4 +192,3 @@ The Petal Radio has been designed to be used in off-grid installations powered b
       - _**Minimum battery bank capacity** - The minimum mAh your battery bank should be_.
 
 :warning: **NOTE**: The provided calculations are to be used as a starting point for designing a solar panel power supply for the Petal. A given location or piece of equipment in your setup may have additional design considerations.  
-
