@@ -172,13 +172,10 @@ The Petal Radio has been designed to be used in off-grid installations powered b
 2. Enter in your location and visit results page using default settings.
 3. Obtain solar radiation data.
    - _It is best practice to design your solar installation for the worst case scenario, make note of the sun-hours for the month with the lowest averge value of sun-hours per day._
-   - _**Figure 7** shows solar radiation data at Camosun College, Interurban Campus  in Victoria, BC, Canada. January has the lowest average sun-hours per day with a value of 1.51 sun-hours, we will use this number in further steps._
-
-![Screen Shot 2024-12-06 at 10 44 33 AM](https://github.com/user-attachments/assets/68b901cf-0ba1-45a1-ab13-be410412fd84)
-
+   - _**Figure 7** shows solar radiation data at Camosun College, Interurban Campus  in Victoria, BC, Canada. December has the lowest average sun-hours per day with a value of 1.10 sun-hours, we will use this number in further steps._
 
 <figure>
-<img src=https://github.com/user-attachments/assets/bf0f8d19-bec8-4e99-bcb6-9245c8e20814>
+<img src=https://github.com/user-attachments/assets/68b901cf-0ba1-45a1-ab13-be410412fd84>
 <figcaption><b>Figure 7 - Camosun College solar radiation data.</b></figcaption>
 </figure>
 
