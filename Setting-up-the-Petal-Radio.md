@@ -141,7 +141,7 @@ The Petal Radio can be powered via the on-board micro-usb connector or the screw
    <br>
    <figcaption><b>Figure 5 - Petal Radio power options.</b></figcaption>
 </figure>
-
+<br>
 Follow these steps to configure the Petal's power supply for LVD-supported battery types.
 
 1. Determine if your battery is lithium iron phospate, lead-acid/AGM, or another type.
