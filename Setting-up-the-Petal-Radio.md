@@ -69,6 +69,7 @@ Follow these steps to flash your device with the FloraNet Firmware.
 
    <figure>
       <img src="https://github.com/user-attachments/assets/89aed82f-2219-413a-801f-b91a72cd88cd" alt="usb" width="30%">
+      
       <figcaption><b>Figure 2 - USB port in PlatformIO.</b></figcaption>
    </figure>
    
@@ -121,7 +122,7 @@ Each Petal in the network requires a unique node ID and name to identify which m
     "6":"Meadow"
 }
 ```
-5. Copy the contents of the [chat-ui]() folder to a micro-SD card and insert the card into the slot on the Petal Radio.
+5. Copy the contents of the [chat-ui](https://github.com/flora-comms/flora-software/tree/main/web-app/chat-ui) folder to a micro-SD card and insert the card into the slot on the Petal Radio.
 
 6. Repeat steps 2 - 5 for each Petal's SD card in the network.
    - _Once the lookup table is written, only the `"0"` key value will need to be modified. The rest of the lookup table should not change._
@@ -141,7 +142,7 @@ The Petal Radio can be powered via the on-board micro-usb connector or the screw
 
 Follow these steps to configure the Petal's power supply for LVD-supported battery types.
 
-1. Determine if your battery is LFP, lead-acid/AGM, or another type.
+1. Determine if your battery is lithium iron phospate, lead-acid/AGM, or another type.
    -  _The LVD is designed to work with 6V and 12V LiFePO4 and 12V lead-acid/AGM battery types._
 2. Find the P1 pin headers on the Petal Radio.
 3. Referring to **Figure 6**, place a jumper across the pin for your battery type and the pin above it.
