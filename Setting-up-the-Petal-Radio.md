@@ -69,7 +69,7 @@ Follow these steps to flash your device with the FloraNet Firmware.
 
    <figure>
       <img src="https://github.com/user-attachments/assets/89aed82f-2219-413a-801f-b91a72cd88cd" alt="usb" width="30%">
-      
+      <br>
       <figcaption><b>Figure 2 - USB port in PlatformIO.</b></figcaption>
    </figure>
    
