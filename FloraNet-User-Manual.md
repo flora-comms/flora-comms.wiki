@@ -40,4 +40,4 @@ We've written custom [firmware](https://github.com/flora-comms/flora-software/fi
 
 ### FloraNet Web-Application
 
-Users can access _FloraNet_ and send messages to other nodes by using the [Web Application](LINK TO WEB-APP FOLDER) we have developed. To limit file size and ensure compatibility across different browsers we have written the application using vanilla javascript, HTML and CSS. 
+Users can access _FloraNet_ and send messages to other nodes by using the [Web Application](https://github.com/flora-comms/flora-software/tree/main/web-app/chat-ui) we have developed. To limit file size and ensure compatibility across different browsers we have written the application using vanilla javascript, HTML and CSS. 
