@@ -15,7 +15,7 @@ When installing petal nodes the two main considerations are range between other 
 
 <figure>
 <img src = "https://github.com/user-attachments/assets/302ffe55-0217-4676-9826-00ed365fe41f" width = "40%">
-
+<br>
 <figcaption><b>Figure 8 - Range testing plotted in GPS application. All colour pins denote the successful transmission and acknowledgement of a message. The green pins note open areas with south facing solar irradiation.</b><figcaption>
 </figure>
 
@@ -35,7 +35,7 @@ Wire an external normally-open button outside the enclosure to the terminal next
 
 <figure>
 <img src="https://github.com/user-attachments/assets/79ee0d16-e90f-43b8-8b6f-9fd3f0572240" width = "55%">
-
+<br>
 <figcaption><b>Figure 9 - 3D-printed enclosure along with an example of an outdoor enclosure for the Petal Radio.</b></figcaption>
 </figure>
 
@@ -50,6 +50,7 @@ We've designed FloraNet so it is compatible with any smart-phone with a modern w
 
 <figure>
 <img src="https://github.com/user-attachments/assets/4d633a1c-3848-4565-9c9d-e41caf0843a5" alt="floranet_wifi" width="50%">
+<br>
 <figcaption><b>Figure 10 - FloraNet Access Point.</b></figcaption>
 </figure> 
 
@@ -57,7 +58,7 @@ We've designed FloraNet so it is compatible with any smart-phone with a modern w
 
 <figure>
 <img src="https://github.com/user-attachments/assets/c806ed32-8543-42b0-a421-986e90a2ea76" alt="floranet-qr-code" width="40%">
-
+<br>
 <figcaption><b>Figure 11 - floranet.local QR-code.</b></figcaption>
 </figure>
 
@@ -76,7 +77,7 @@ We've designed the user interface to be intuitive for any user that loads it on 
 
 <figure>
 <img src="https://github.com/user-attachments/assets/3075f72c-de0c-4b66-86d7-fb4d12886d68" width = "80%">
-
+<br>
 <figcaption><b>Figure 12 - FloraNet Web Application</b></figcaption>
 </figure>
 

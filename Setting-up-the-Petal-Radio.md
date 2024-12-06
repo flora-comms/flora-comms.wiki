@@ -79,6 +79,7 @@ Follow these steps to flash your device with the FloraNet Firmware.
 3. Click the upload button in platformIO and wait for the firmware to compile and write to the device.
    <figure>
       <img src="https://github.com/user-attachments/assets/93b5edc1-b456-4999-b150-6d57d98de329" alt="upload" width="35%">
+      <br>
       <figcaption><b>Figure 3 - The upload button in PlatformIO in the bottom left of the screen.</b></figcaption>
    </figure>
       
@@ -137,6 +138,7 @@ The Petal Radio can be powered via the on-board micro-usb connector or the screw
 
 <figure>
    <img src="https://github.com/user-attachments/assets/f23903cf-e690-4172-b07d-6a931f29c835" width ="50%">
+   <br>
    <figcaption><b>Figure 5 - Petal Radio power options.</b></figcaption>
 </figure>
 
@@ -148,10 +150,11 @@ Follow these steps to configure the Petal's power supply for LVD-supported batte
 3. Referring to **Figure 6**, place a jumper across the pin for your battery type and the pin above it.
 <figure>
 <img src=https://github.com/user-attachments/assets/db12af88-d08e-40d2-bdab-b643082ffcd9 width = 50% alt="Figure 6 - Battery selction headers">
+<br>
 <figcaption><b>Figure 6 - Battery selction headers.</b></figcaption>
 </figure>
 
-   - _Incorrectly placing the pin header will not damage the board, but the LVD will not function correctly. The Petal may also enter a false disconnect state, preventing it from powering up at all. This can be solved by removing the pin header. The LVD can be tested and verified by connecting a variable voltage supply to the battery terminals and sweeping the range of voltages for you desired battery type found in **Table 1** below and verifying that the board is powered above the disconnect voltage and unpowered below the reconnect voltage._
+   - _The LVD can be tested and verified by connecting a variable voltage supply to the battery terminals and sweeping the range of voltages for you desired battery type found in **Table 1** below and verifying that the board is powered above the disconnect voltage and unpowered below the reconnect voltage._
 
 <figure>
 <figcaption><b>Table 1 - The LVD voltage settings for each battery type.</b></figcaption> <br>
@@ -182,7 +185,7 @@ The Petal Radio has been designed to be used in off-grid installations powered b
       - _**Sun Hours** - This is the value found from https://pvwatts.nrel.gov_.
       - _**No Charge Life** - This is the amount of days you would like the Petal to remain powered given a situation where the solar panel is not producing any charge_.
       - _**Battery Bank Voltage** - The voltage of your chosen battery bank configuration_.
-5. Use the recommended values to size your battery appropriately.
+5. Use the recommended values to size your battery and solar panel appropriately.
    - _The spreadsheet will provide you with three recomendations_.
       - _**Minimum Solar Panel Voltage** - The minimum open-circuit voltage of your solar panel._
       - _**Minimum solar panel wattage** - The minimum solar panel wattage output **AFTER** the charge controller._
