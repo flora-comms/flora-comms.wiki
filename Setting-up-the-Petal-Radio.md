@@ -179,7 +179,7 @@ The Petal Radio has been designed to be used in off-grid installations powered b
 <figcaption><b>Figure 7 - Camosun College solar radiation data.</b></figcaption>
 </figure>
 
-4. Open the [Petal Solar Calculator]() and fill in parameters.
+4. Open the [Petal Solar Calculator](https://github.com/flora-comms/flora-hardware/blob/main/pcb-references/power/petal-solar-calculator.xlsx) and fill in parameters.
    -  _The spreadsheet has the following parameters:_
       - _**Duty Cycle** - This is the percentage of time the Petal will actively be in use. (ie. connected and sending messages to other nodes_) 
       - _**Sun Hours** - This is the value found from https://pvwatts.nrel.gov_.
