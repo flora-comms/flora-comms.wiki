@@ -4,10 +4,10 @@ _Figure 1 - FloraNet Architecture_
 
 ## Table of Contents
 - [FloraNet User Manual](floranet-user-manual)
-  - [FloraNet](Home#floranet)
-    - [Petal Radio](Home#petal-radio)
-    - [FloraNet Firmware](Home#floranet-firmware)
-    - [FloraNet Web-Application](Home#floranet-web-application)
+  - [FloraNet](floranet-user-manual#floranet)
+    - [Petal Radio](floranet-user-manual#petal-radio)
+    - [FloraNet Firmware](floranet-user-manual#floranet-firmware)
+    - [FloraNet Web-Application](floranet-user-manual#floranet-web-application)
 - [Setting Up the Petal Radio](setting-up-the-petal-radio)
   - [Firmware](setting-up-the-petal-radio#firmware)
     - [Creating the Build Environment](setting-up-the-petal-radio#creating-the-build-environment)
