@@ -176,6 +176,7 @@ The Petal Radio has been designed to be used in off-grid installations powered b
 
 <figure>
 <img src=https://github.com/user-attachments/assets/68b901cf-0ba1-45a1-ab13-be410412fd84 width = "70%">
+<br>
 <figcaption><b>Figure 7 - Camosun College solar radiation data.</b></figcaption>
 </figure>
 
