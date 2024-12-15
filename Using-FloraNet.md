@@ -54,6 +54,7 @@ We've designed _FloraNet_ so it is compatible with any smart-phone with a modern
 <figcaption><b>Figure 10 - FloraNet Access Point.</b></figcaption>
 </figure> 
 <br>
+
 3. Scan the QR code shown in **Figure 11** or navigate to _floranet.local_ in your web browser to launch the web app.
 
 <figure>
