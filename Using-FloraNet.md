@@ -54,6 +54,7 @@ We've designed _FloraNet_ so it is compatible with any smart-phone with a modern
 <figcaption><b>Figure 10 - FloraNet Access Point.</b></figcaption>
 </figure> 
 <br>
+<br>
 
 3. Scan the QR code shown in **Figure 11** or navigate to _floranet.local_ in your web browser to launch the web app.
 
@@ -62,6 +63,8 @@ We've designed _FloraNet_ so it is compatible with any smart-phone with a modern
 <br>
 <figcaption><b>Figure 11 - floranet.local QR-code.</b></figcaption>
 </figure>
+<br>
+<br>
 
 :warning: **NOTE**: The web-application will close the connection to reserve the nodes battery after five minutes of inactivity. In the event of a timeout, repeat the above steps to reconnect to the node.
 
