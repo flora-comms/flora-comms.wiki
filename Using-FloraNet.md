@@ -85,3 +85,5 @@ We've designed the user interface to be intuitive for any user that loads it on 
 <figcaption><b>Figure 12 - FloraNet Web Application</b></figcaption>
 </figure>
 
+[Home](floranet-user-manual)
+
