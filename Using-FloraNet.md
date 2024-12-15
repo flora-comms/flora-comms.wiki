@@ -49,7 +49,7 @@ We've designed _FloraNet_ so it is compatible with any smart-phone with a modern
 2. Connect to the _FloraNet_ Wi-Fi access point using a smartphone or desktop.
 
 <figure>
-<img src="https://github.com/user-attachments/assets/4d633a1c-3848-4565-9c9d-e41caf0843a5" alt="floranet_wifi" width="50%">
+<img src="https://github.com/user-attachments/assets/4d633a1c-3848-4565-9c9d-e41caf0843a5" alt="floranet_wifi" width="40%">
 <br>
 <figcaption><b>Figure 10 - FloraNet Access Point.</b></figcaption>
 </figure> 
@@ -59,7 +59,7 @@ We've designed _FloraNet_ so it is compatible with any smart-phone with a modern
 3. Scan the QR code shown in **Figure 11** or navigate to _floranet.local_ in your web browser to launch the web app.
 
 <figure>
-<img src="https://github.com/user-attachments/assets/c806ed32-8543-42b0-a421-986e90a2ea76" alt="floranet-qr-code" width="40%">
+<img src="https://github.com/user-attachments/assets/c806ed32-8543-42b0-a421-986e90a2ea76" alt="floranet-qr-code" width="30%">
 <br>
 <figcaption><b>Figure 11 - floranet.local QR-code.</b></figcaption>
 </figure>
